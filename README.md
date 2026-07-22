@@ -11,6 +11,16 @@ The **JavaScript Login Form** is a beginner-friendly front-end project designed 
 This project is ideal for learning how JavaScript interacts with HTML form elements through the Document Object Model (DOM).
 
 ---
+## 📸 Project Preview
+
+![Project Preview](preview.png)
+
+> If the image doesn't appear, use this URL instead:
+
+```markdown
+![Project Preview](https://raw.githubusercontent.com/Joni250/javascript-login-form/main/preview.png)
+```
+--
 
 ## ✨ Features
 
@@ -76,15 +86,7 @@ git clone https://github.com/Joni250/javascript-login-form.git
 
 ---
 
-## 📸 Project Preview
 
-![Project Preview](preview.png)
-
-> If the image doesn't appear, use this URL instead:
-
-```markdown
-![Project Preview](https://raw.githubusercontent.com/Joni250/javascript-login-form/main/preview.png)
-```
 ---
 ## 🌐 Live Demo
 
